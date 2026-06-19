@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Stackly Insurance</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+<div id="preloader"><div class="loader"></div></div>
+
+<header>
+  <div class="container">
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <img src="Assets/logo_emerald.webp" alt="Stackly" style="height: 40px; width: auto;">
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <div class="nav-buttons">
+          <a href="login.html" class="btn btn-outline"><i class="fas fa-sign-in-alt"></i> Login</a>
+          <a href="signup.html" class="btn btn-primary"><i class="fas fa-user-plus"></i> Sign Up</a>
+        </div>
+      </ul>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<div class="nav-overlay"></div>
+
+<!-- ===== SECTION 1: Contact Hero ===== -->
+<section class="page-hero">
+  <div class="container">
+    <h1>Contact Us</h1>
+    <p>We're here to help! Reach out to us anytime for questions, quotes, or support.</p>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span>/</span>
+      <span>Contact</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 2: Contact Info Cards ===== -->
+<section class="contact-info-section">
+  <div class="container">
+    <div class="contact-info-grid">
+      <div class="contact-info-card animate-on-scroll delay-1">
+        <div class="contact-info-icon"><i class="fas fa-phone"></i></div>
+        <h3>Call Us</h3>
+        <p>9976527238</p>
+        <p>8248794256</p>
+        <span>Mon-Fri 8am-6pm</span>
+      </div>
+      <div class="contact-info-card animate-on-scroll delay-2">
+        <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+        <h3>Email Us</h3>
+        <p>info@stacklyinsurance.com</p>
+        <p>support@stacklyinsurance.com</p>
+        <span>We reply within 24hrs</span>
+      </div>
+      <div class="contact-info-card animate-on-scroll delay-3">
+        <div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+        <h3>Visit Us</h3>
+        <p>Chinna tirupati</p>
+        <p>Salem, Tamilnadu-636455</p>
+        <span>Open Mon-Fri</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 3: Contact Form ===== -->
+<section class="contact-form-section">
+  <div class="container">
+    <div class="contact-form-wrapper">
+      <div class="contact-form-box animate-on-scroll">
+        <h2>Send Us a Message</h2>
+        <p>Have a question or need assistance? Fill out the form below and our team will get back to you shortly.</p>
+        <form class="contact-form" onsubmit="event.preventDefault(); submitContactForm();">
+          <div class="form-row">
+            <div class="form-group">
+              <label><i class="fas fa-user"></i> Your Name</label>
+              <input type="text" id="contactName" placeholder="John Doe" required>
+            </div>
+            <div class="form-group">
+              <label><i class="fas fa-envelope"></i> Email Address</label>
+              <input type="email" id="contactEmail" placeholder="yourname@gmail.com" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label><i class="fas fa-phone"></i> Phone Number</label>
+              <input type="tel" id="contactPhone" placeholder="+1 (555) 123-4567">
+            </div>
+            <div class="form-group">
+              <label><i class="fas fa-tag"></i> Subject</label>
+              <select required>
+                <option value="">Select a subject</option>
+                <option>General Inquiry</option>
+                <option>Insurance Quote</option>
+                <option>Claim Support</option>
+                <option>Policy Change</option>
+                <option>Feedback</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label><i class="fas fa-comment"></i> Message</label>
+            <textarea rows="5" placeholder="Tell us how we can help you..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Send Message</button>
+        </form>
+      </div>
+      <div class="contact-form-image animate-on-scroll delay-2">
+        <img src="Assets/health-insurance-template.webp" alt="Contact">
+        <div class="contact-testimonial">
+          <p>"The team at Stackly went above and beyond to help me with my claim. Exceptional service!"</p>
+          <div class="contact-testimonial-author">
+            <strong>- Robert Williams</strong>
+            <span>★★★★★</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 4: Map ===== -->
+<section class="contact-map">
+  <div class="container">
+    <div class="map-container animate-on-scroll">
+      <iframe src="https://www.google.com/maps?q=Chinna+Tirupati+Salem+636455&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Office Location"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand footer-section">
+        <a href="index.html" class="logo">
+          <img src="Assets/logo_emerald.webp" alt="Stackly" style="height: 40px; width: auto;">
+        </a>
+        <p>Stackly Insurance has been providing reliable insurance solutions since 1998. We're committed to protecting what matters most to you.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <button class="footer-toggle">Quick Links <i class="fas fa-chevron-down"></i></button>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+          <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+          <li><a href="blog.html"><i class="fas fa-chevron-right"></i> Blog</a></li>
+          <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <button class="footer-toggle">Services <i class="fas fa-chevron-down"></i></button>
+        <h4>Services</h4>
+        <ul class="footer-links">
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Health Insurance</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Life Insurance</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Property Insurance</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Auto Insurance</a></li>
+          <li><a href="services.html"><i class="fas fa-chevron-right"></i> Travel Insurance</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <button class="footer-toggle">Contact Info <i class="fas fa-chevron-down"></i></button>
+        <h4>Contact Info</h4>
+        <ul class="footer-contact">
+          <li><i class="fas fa-map-marker-alt"></i> Chinna tirupati Salem - 636455</li>
+          <li><i class="fas fa-phone"></i> 8248794156</li>
+          <li><i class="fas fa-envelope"></i> info@stacklyinsurance.com</li>
+          <li><i class="fas fa-clock"></i> Mon - Fri: 8:00 AM - 6:00 PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Stackly Insurance. All rights reserved.</span>
+      <span><a href="#" style="color: #64748b; transition: var(--transition);">Privacy Policy</a> | <a href="#" style="color: #64748b; transition: var(--transition);">Terms of Service</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+<script src="js/main.js"></script>
+<script>
+const contactNameInput = document.getElementById('contactName');
+contactNameInput.addEventListener('input', function() {
+  const nameRegex = /^[A-Za-z\s]*$/;
+  if (!nameRegex.test(this.value)) {
+    alert('Please use only aphabets to enter a name');
+    this.value = this.value.replace(/[^A-Za-z\s]/g, '');
+  }
+});
+
+const contactEmailInput = document.getElementById('contactEmail');
+contactEmailInput.addEventListener('blur', function() {
+  const email = this.value.trim();
+  if (email && !/^[a-z0-9._%+-]+@gmail\.com$/i.test(email)) {
+    alert('Please enter only Gmail address');
+    this.value = '';
+    this.focus();
+  }
+});
+
+const contactPhoneInput = document.getElementById('contactPhone');
+contactPhoneInput.addEventListener('input', function() {
+  if (/[a-zA-Z]/.test(this.value)) {
+    alert('Only numerals are allowed in phone number');
+    this.value = this.value.replace(/[a-zA-Z]/g, '');
+  }
+});
+
+function submitContactForm() {
+  const email = document.getElementById('contactEmail').value.trim();
+  if (!/^[a-z0-9._%+-]+@gmail\.com$/i.test(email)) {
+    alert('Please enter only Gmail address');
+    return;
+  }
+  alert('Thank you for your message! We will get back to you within 24 hours.');
+}
+</script>
+</body>
+</html>
